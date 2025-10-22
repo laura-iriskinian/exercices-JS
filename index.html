@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Note Manager</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container py-4">
+  <h1 class="text-center mb-4">Gestionnaire de notes</h1>
+
+  <div class="row">
+    <div class="col-md-4">
+      <form id="note-form" class="p-3 border rounded">
+        <div class="mb-3">
+          <label for="title" class="form-label">Titre</label>
+          <input id="title" class="form-control" placeholder="Titre de la note">
+          <div id="error" class="text-danger small mt-1"></div>
+        </div>
+        <div class="mb-3">
+          <label for="description" class="form-label">Description</label>
+          <textarea id="description" class="form-control" placeholder="Détails..."></textarea>
+        </div>
+        <button id="submit-btn" class="btn btn-primary w-100">Créer</button>
+      </form>
+    </div>
+    <div class="col-md-8">
+      <div class="mb-3">
+        <label for="sort-select">Trier par :</label>
+        <select id="sort-select" class="form-control w-50">
+          <option value="date-desc">Date (plus récent)</option>
+          <option value="date-asc">Date (plus ancien)</option>
+          <option value="title-asc">Titre A → Z</option>
+          <option value="title-desc">Titre Z → A</option>
+        </select>
+      </div>
+
+      <div id="notes-list" class="d-flex flex-wrap justify-content-start"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
